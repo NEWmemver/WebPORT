@@ -8,7 +8,7 @@ const portfolioConfig = {
   educationPeriod: "2026 – 2029",
   github: "https://github.com/NEWmemver",
   projects: {
-    catchthefruits: { demo: "https://scratch.mit.edu/projects/1386863117/" },
+    catchthefruits: { demo: "https://scratch.mit.edu/projects/1447301763/" },
     studyflow: { demo: "" },
     orchard: { demo: "" },
     bloom: { demo: "" },
